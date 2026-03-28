@@ -1,0 +1,1 @@
+# UUPS-Upgradeable-ERC20-with-AccessControl-Pausable
